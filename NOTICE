@@ -1,0 +1,16 @@
+Folia 音乐 · HarmonyOS NEXT 容器
+Copyright (C) 2026 Folia HarmonyOS port contributors
+
+本工程把 Folia 的 Web 产物装进 HarmonyOS NEXT（ArkWeb + ArkTS）容器，
+依据其公开源码与界面行为实现，不是上游官方发布的 HarmonyOS 客户端。
+
+上游项目：
+  Folia          https://github.com/chthollyphile/folia-major
+  Folia-Sonnet   https://github.com/Folia-CE/folia-sonnet
+
+上游项目以 GNU Affero General Public License v3.0（AGPL-3.0）发布。
+本工程作为其衍生作品，同样以 AGPL-3.0 发布，完整许可证见 LICENSE 文件。
+
+本工程不包含上游 Web 产物、Android 端源代码、Node.js 运行时、原生二进制、
+音频分析模型或任何第三方音源服务的私有密钥。在线音乐内容与接口的版权、
+使用条款归各自权利人及服务提供方所有。

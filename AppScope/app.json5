@@ -1,0 +1,10 @@
+{
+  "app": {
+    "bundleName": "com.wuwen.folia",
+    "vendor": "folia-web-harmony",
+    "versionCode": 7290001,
+    "versionName": "0.7.29.1",
+    "icon": "$media:app_icon",
+    "label": "$string:app_name"
+  }
+}

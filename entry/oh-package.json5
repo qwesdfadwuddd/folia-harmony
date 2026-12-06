@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Folia HarmonyOS entry module",
+  "main": "",
+  "author": "folia-harmony",
+  "license": "AGPL-3.0",
+  "dependencies": {}
+}

@@ -1,0 +1,25 @@
+# 构建产物
+build/
+.hvigor/
+.idea/
+oh_modules/
+local.properties
+*.hap
+*.app
+
+# 上游 Web 产物：用 folia-sonnet 的 dist 覆盖进来，不入库。
+# 只保留鸿蒙侧自己的垫片，其余全部由构建时拷入（见 docs/BUILD.md）。
+entry/src/main/resources/rawfile/web/*
+!entry/src/main/resources/rawfile/web/capacitor-shim.js
+
+# 签名材料，任何情况下都不要提交
+*.p12
+*.p7b
+*.cer
+*.csr
+
+# 日志与临时文件
+*.log
+.mimosa/
+.DS_Store
+Thumbs.db

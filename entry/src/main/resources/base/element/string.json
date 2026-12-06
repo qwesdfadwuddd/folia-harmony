@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Folia 音乐播放器（鸿蒙版）"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Folia 音乐播放器主界面"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Folia 音乐"
+    },
+    {
+      "name": "permission_background_reason",
+      "value": "用于在后台持续播放音乐并显示媒体控制卡片"
+    },
+    {
+      "name": "app_name",
+      "value": "Folia 音乐"
+    }
+  ]
+}

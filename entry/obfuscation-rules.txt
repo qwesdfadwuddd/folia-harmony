@@ -1,0 +1,5 @@
+# Define project specific obfuscation rules here.
+# For more details, see
+#   https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/source-obfuscation-V5
+
+# Obfuscation is disabled in entry/build-profile.json5 for this project.

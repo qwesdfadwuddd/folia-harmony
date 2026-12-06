@@ -1,0 +1,7 @@
+{
+  "modelVersion": "6.1.1",
+  "name": "folia-harmony",
+  "version": "1.0.0",
+  "description": "Folia music player for HarmonyOS NEXT",
+  "dependencies": {},
+}
